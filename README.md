@@ -16,42 +16,40 @@
 
 Este repositório reúne materiais didáticos, atividades e ferramentas
 computacionais desenvolvidas para o ensino de criptografia e segurança
-da informação.
-
-O objetivo é integrar teoria e prática, permitindo a compreensão dos
-algoritmos criptográficos, seus fundamentos, aplicações e limitações
-por meio da experimentação computacional.
+da informação, integrando fundamentação teórica e experimentação prática.
 
 ## Materiais
 
-| Material | Descrição |
-|:---|:---|
-| Aula | Slides e conteúdo teórico. |
-| Atividades | Exercícios e desafios práticos. |
-| Laboratório | Software interativo para experimentação criptográfica. |
-| Código-fonte | Implementações dos algoritmos e recursos computacionais. |
+| Material | Descrição | Acesso |
+|:---|:---|:---|
+| Aula | Apresentação e conteúdo teórico | [Acessar PDF](./Aula.pdf) |
+| Atividade | Exercícios e experimentação | [Acessar PDF](./Atividades.pdf) |
+| Código-fonte | Implementação do laboratório | [Acessar código](./laboratorio_criptografia/) |
 
 ## Laboratório de Criptografia
 
-O laboratório permite explorar experimentalmente diferentes mecanismos
-criptográficos, analisar seus resultados e compreender suas propriedades.
+O laboratório permite explorar diferentes mecanismos criptográficos,
+analisar seus resultados e compreender suas propriedades e limitações.
 
 ### Instalação
 
-Acesse o diretório do laboratório e crie um ambiente virtual Python:
+Extraia o arquivo ZIP, acesse o diretório do laboratório e crie
+um ambiente virtual:
 
 ```bash
 python -m venv .venv
 ```
 
-Ative o ambiente virtual:
+Ative o ambiente virtual.
 
-**Linux/macOS**
+**Linux/macOS:**
+
 ```bash
 source .venv/bin/activate
 ```
 
-**Windows**
+**Windows:**
+
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
@@ -65,12 +63,10 @@ pip install -r requirements.txt
 ## Finalidade acadêmica
 
 Os materiais e softwares disponibilizados possuem finalidade
-exclusivamente didática. As implementações podem apresentar
-simplificações intencionais e não são destinadas à utilização
-em ambientes de produção.
+didática. As implementações podem apresentar simplificações
+intencionais e não são destinadas a ambientes de produção.
 
-Sugestões, correções e contribuições podem ser encaminhadas
-por meio das Issues do GitHub.
+Sugestões e correções podem ser encaminhadas pela aba Issues.
 
 ---
 
