@@ -1,191 +1,85 @@
 <div align="center">
 
-# 🔐 Criptografia e Segurança da Informação
+# Criptografia e Segurança da Informação
 
-### Da teoria à prática: compreendendo os mecanismos de proteção da informação
+**Fundamentos teóricos, atividades práticas e experimentação computacional**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Security](https://img.shields.io/badge/Cybersecurity-0F172A?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Education](https://img.shields.io/badge/Education-2563EB?style=for-the-badge&logo=bookstack&logoColor=white)
-![GitHub](https://img.shields.io/badge/Public_Repository-181717?style=for-the-badge&logo=github&logoColor=white)
-
-**Material didático • Atividades práticas • Laboratório computacional**
-
----
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0F172A?style=for-the-badge)
+![Education](https://img.shields.io/badge/Education-2563EB?style=for-the-badge)
 
 </div>
 
-## 📖 Sobre o repositório
+---
 
-Este repositório reúne materiais didáticos, atividades práticas,
-implementações computacionais e ferramentas educacionais voltadas
-ao estudo da criptografia e da segurança da informação.
+## Sobre o repositório
 
-A proposta é integrar fundamentos teóricos e experimentação prática,
-permitindo compreender não apenas como os algoritmos criptográficos
-funcionam, mas também suas aplicações, limitações e implicações
-na segurança dos sistemas computacionais.
+Este repositório reúne materiais didáticos, atividades e ferramentas
+computacionais desenvolvidas para o ensino de criptografia e segurança
+da informação.
 
-> A melhor maneira de compreender um algoritmo é experimentar seu funcionamento.
+O objetivo é integrar teoria e prática, permitindo a compreensão dos
+algoritmos criptográficos, seus fundamentos, aplicações e limitações
+por meio da experimentação computacional.
 
-## 📚 Conteúdo
-
-Os materiais contemplam conceitos fundamentais e aplicações
-computacionais relacionados aos seguintes tópicos:
-
-- Fundamentos de segurança da informação;
-- Confidencialidade, integridade e disponibilidade;
-- Criptografia clássica e moderna;
-- Criptografia simétrica e assimétrica;
-- Funções hash;
-- Assinaturas digitais;
-- Autenticação e integridade de dados;
-- Experimentação com algoritmos criptográficos.
-
-## 📂 Organização do repositório
-
-```text
-📦 Repositório
- ┣ 📂 aulas/
- ┃ ┗ 📄 Slides e materiais didáticos
- ┣ 📂 atividades/
- ┃ ┗ 📄 Exercícios e desafios práticos
- ┣ 📂 laboratorio_criptografia/
- ┃ ┣ 🐍 Código-fonte
- ┃ ┣ 📄 requirements.txt
- ┃ ┗ 📄 Documentação
- ┣ 📂 materiais_complementares/
- ┃ ┗ 📄 Referências e recursos adicionais
- ┗ 📄 README.md
-```
+## Materiais
 
 | Material | Descrição |
 |:---|:---|
-| 📑 Aulas | Apresentações e fundamentação teórica. |
-| 📝 Atividades | Exercícios para aplicação dos conceitos estudados. |
-| 🧪 Laboratório | Software educacional para experimentação criptográfica. |
-| 💻 Código-fonte | Implementações e exemplos computacionais. |
-| 📚 Materiais complementares | Referências e recursos para aprofundamento. |
+| Aula | Slides e conteúdo teórico. |
+| Atividades | Exercícios e desafios práticos. |
+| Laboratório | Software interativo para experimentação criptográfica. |
+| Código-fonte | Implementações dos algoritmos e recursos computacionais. |
 
-## 🧪 Laboratório de Criptografia
+## Laboratório de Criptografia
 
-O laboratório computacional foi desenvolvido como uma ferramenta
-de apoio ao ensino, permitindo explorar conceitos criptográficos
-por meio de experimentos e implementações práticas.
+O laboratório permite explorar experimentalmente diferentes mecanismos
+criptográficos, analisar seus resultados e compreender suas propriedades.
 
-A proposta é incentivar a investigação, a formulação de hipóteses
-e a análise dos resultados produzidos pelos algoritmos.
+### Instalação
 
-### Fluxo de aprendizagem
-
-```mermaid
-flowchart LR
-    A["📖 Fundamentação<br/>teórica"] --> B["💻 Experimentação<br/>computacional"]
-    B --> C["🔍 Análise dos<br/>resultados"]
-    C --> D["🧠 Discussão<br/>crítica"]
-    D --> A
-
-    style A fill:#1e3a8a,color:#fff,stroke:#1e3a8a
-    style B fill:#0e7490,color:#fff,stroke:#0e7490
-    style C fill:#047857,color:#fff,stroke:#047857
-    style D fill:#6d28d9,color:#fff,stroke:#6d28d9
-```
-
-## 🚀 Como utilizar o laboratório
-
-### 1. Pré-requisitos
-
-- Python 3;
-- Gerenciador de pacotes `pip`;
-- Git (opcional).
-
-### 2. Download
-
-Faça o download do repositório utilizando a opção
-**Code → Download ZIP** ou clone-o utilizando o Git.
-
-### 3. Configuração do ambiente
-
-Acesse o diretório do laboratório:
+Acesse o diretório do laboratório e crie um ambiente virtual Python:
 
 ```bash
-cd laboratorio_criptografia
+python -m venv .venv
 ```
 
-Crie um ambiente virtual:
+Ative o ambiente virtual:
 
-```bash
-python3 -m venv .venv
-```
-
-Ative o ambiente virtual.
-
-**Linux/macOS:**
-
+**Linux/macOS**
 ```bash
 source .venv/bin/activate
 ```
 
-**Windows (PowerShell):**
-
+**Windows**
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Instalação das dependências
+Instale as dependências:
 
 ```bash
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
-Após a instalação, consulte as instruções disponíveis no
-diretório do laboratório para executar a aplicação.
+## Finalidade acadêmica
 
-## 🎯 Objetivos de aprendizagem
+Os materiais e softwares disponibilizados possuem finalidade
+exclusivamente didática. As implementações podem apresentar
+simplificações intencionais e não são destinadas à utilização
+em ambientes de produção.
 
-- Compreender os fundamentos da criptografia;
-- Identificar diferenças entre mecanismos criptográficos;
-- Relacionar conceitos matemáticos e implementações computacionais;
-- Investigar o comportamento dos algoritmos experimentalmente;
-- Reconhecer vulnerabilidades e limitações;
-- Desenvolver uma postura crítica sobre segurança da informação.
-
-## ⚠️ Aviso de segurança
-
-As implementações disponibilizadas neste repositório possuem
-finalidade acadêmica e educacional.
-
-Alguns algoritmos podem ser apresentados de forma simplificada
-ou intencionalmente vulnerável para facilitar a compreensão
-de seus mecanismos.
-
-Essas implementações não devem ser utilizadas para proteger
-informações sensíveis ou em ambientes de produção sem a devida
-validação técnica.
-
-## 🤝 Contribuições
-
-Sugestões, correções e melhorias são bem-vindas.
-
-Caso encontre algum problema nos materiais ou no software,
-utilize a aba **Issues** do GitHub para reportá-lo.
-
-## 👨‍🏫 Autor
-
-**Dr. Adriano Barbosa Silva**
-
-Doutor em Ciência da Computação
-
-[![Lattes](https://img.shields.io/badge/Currículo_Lattes-005A9C?style=for-the-badge)](https://lattes.cnpq.br/7862099925808472)
+Sugestões, correções e contribuições podem ser encaminhadas
+por meio das Issues do GitHub.
 
 ---
 
 <div align="center">
 
-### Conhecimento compartilhado é conhecimento multiplicado.
+**Dr. Adriano Barbosa Silva**
 
-**Desenvolvido para fins acadêmicos e educacionais.**
+Doutor em Ciência da Computação
 
-⭐ Se este material foi útil, considere favoritar o repositório.
+[Currículo Lattes](https://lattes.cnpq.br/7862099925808472)
 
 </div>
